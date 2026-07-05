@@ -1,0 +1,11 @@
+[project]
+name = "podcast-to-blog"
+version = "1.0.0"
+description = "Convert podcast audio to blog posts"
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 100
+
+[tool.mypy]
+strict = false

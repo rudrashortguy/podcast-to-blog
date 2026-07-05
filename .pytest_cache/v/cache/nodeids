@@ -1,0 +1,6 @@
+[
+  "tests/test_main.py::test_convert_invalid_rss",
+  "tests/test_main.py::test_generate_blog_fallback_no_ollama",
+  "tests/test_main.py::test_health",
+  "tests/test_main.py::test_transcribe_placeholder"
+]
